@@ -1,11 +1,9 @@
 // 開催日程データ(毎週月曜日0時に申込みフォームの内容から自動更新)
 // full: true にすると「満席」と表示され、予約ボタンが押せなくなります
 // 開催日を過ぎた回は自動で表示されなくなります
-const UPDATED = "2026-11-09";
+const UPDATED = "2026-11-23";
 
 const EVENTS = [
-  { date: "2026-11-22", start: "11:00", end: "12:00", pref: "兵庫", city: "尼崎市", venue: "すこやかプラザ", address: "兵庫県尼崎市七松町1-3-1 フェスタ立花南館5階", full: false },
-  { date: "2026-11-22", start: "13:00", end: "14:00", pref: "兵庫", city: "尼崎市", venue: "塚口さんさんタウン", address: "兵庫県尼崎市南塚口町2-1", full: false },
   { date: "2026-11-28", start: "10:30", end: "11:40", pref: "広島", city: "広島市", venue: "南区民文化センター", address: "広島市南区比治山本町16-27", full: false },
   { date: "2026-11-28", start: "13:00", end: "14:10", pref: "広島", city: "広島市", venue: "佐伯区民文化センター", address: "広島市佐伯区五日市中央6-1-10", full: false },
   { date: "2026-11-28", start: "15:30", end: "16:40", pref: "広島", city: "広島市", venue: "東区民文化センター", address: "広島市東区東蟹屋町10-31", full: false },
