@@ -1,14 +1,9 @@
 // 開催日程データ(毎週月曜日0時に申込みフォームの内容から自動更新)
 // full: true にすると「満席」と表示され、予約ボタンが押せなくなります
 // 開催日を過ぎた回は自動で表示されなくなります
-const UPDATED = "2026-11-23";
+const UPDATED = "2026-11-30";
 
 const EVENTS = [
-  { date: "2026-11-28", start: "10:30", end: "11:40", pref: "広島", city: "広島市", venue: "南区民文化センター", address: "広島市南区比治山本町16-27", full: false },
-  { date: "2026-11-28", start: "13:00", end: "14:10", pref: "広島", city: "広島市", venue: "佐伯区民文化センター", address: "広島市佐伯区五日市中央6-1-10", full: false },
-  { date: "2026-11-28", start: "15:30", end: "16:40", pref: "広島", city: "広島市", venue: "東区民文化センター", address: "広島市東区東蟹屋町10-31", full: false },
-  { date: "2026-11-29", start: "11:00", end: "12:00", pref: "大阪", city: "大阪市", venue: "港区民センター", address: "大阪市港区磯路1-7-17", full: false },
-  { date: "2026-11-29", start: "13:00", end: "14:00", pref: "大阪", city: "大阪市", venue: "西淀川区民会館", address: "大阪市西淀川区大和田2-5-7", full: false },
   { date: "2026-12-05", start: "11:00", end: "12:00", pref: "大阪", city: "大阪市", venue: "東成区民センター", address: "大阪市東成区大今里西3-2-17", full: false },
   { date: "2026-12-12", start: "10:30", end: "11:30", pref: "兵庫", city: "西宮市", venue: "市民・大学共創プラザ", address: "兵庫県西宮市北口町1-2 ACTA西宮東館6階", full: false },
   { date: "2026-12-12", start: "13:00", end: "14:00", pref: "兵庫", city: "宝塚市", venue: "中央公民館", address: "兵庫県宝塚市末広町3-53", full: false },
