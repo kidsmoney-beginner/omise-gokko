@@ -1,10 +1,9 @@
 // 開催日程データ(毎週月曜日0時に申込みフォームの内容から自動更新)
 // full: true にすると「満席」と表示され、予約ボタンが押せなくなります
 // 開催日を過ぎた回は自動で表示されなくなります
-const UPDATED = "2026-11-30";
+const UPDATED = "2026-12-07";
 
 const EVENTS = [
-  { date: "2026-12-05", start: "11:00", end: "12:00", pref: "大阪", city: "大阪市", venue: "東成区民センター", address: "大阪市東成区大今里西3-2-17", full: false },
   { date: "2026-12-12", start: "10:30", end: "11:30", pref: "兵庫", city: "西宮市", venue: "市民・大学共創プラザ", address: "兵庫県西宮市北口町1-2 ACTA西宮東館6階", full: false },
   { date: "2026-12-12", start: "13:00", end: "14:00", pref: "兵庫", city: "宝塚市", venue: "中央公民館", address: "兵庫県宝塚市末広町3-53", full: false },
   { date: "2026-12-12", start: "15:00", end: "16:00", pref: "兵庫", city: "伊丹市", venue: "東リ いたみホール", address: "兵庫県伊丹市宮ノ前1-1-3", full: false },
