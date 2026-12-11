@@ -47,7 +47,7 @@ const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
 const PREFILL_BASE = "https://docs.google.com/forms/d/e/1FAIpQLSfetelv97Szc19IsA71HUA94AB-erNb4Kf1Qyy0hOgquhuMHg/viewform?usp=pp_url&entry.382957548=";
 const WEEK_MARK = ["㈰", "㈪", "㈫", "㈬", "㈭", "㈮", "㈯"];
 const choiceLabel = (e) =>
-  `${e.city} ${e.venue} ${e.day.getMonth() + 1}月${e.day.getDate()}日${WEEK_MARK[e.day.getDay()]} ${e.start}～${e.end}`;
+  `${e.waitlist ? "【キャンセル待ち】" : ""}${e.city} ${e.venue} ${e.day.getMonth() + 1}月${e.day.getDate()}日${WEEK_MARK[e.day.getDay()]} ${e.start}～${e.end}`;
 const prefillUrl = (e) => withReferral(PREFILL_BASE + encodeURIComponent(choiceLabel(e)));
 
 const linkToForm = (a) => {
@@ -114,7 +114,7 @@ const render = (pref) => {
             </span>
             ${e.full
               ? '<span class="slot__btn is-disabled" aria-disabled="true">満席</span>'
-              : `<a class="slot__btn" data-event-date="${e.date}" data-region="${e.pref}" data-venue="${e.city} ${e.venue}" href="${prefillUrl(e)}" target="_blank" rel="noopener">無料で予約</a>`}
+              : `<a class="slot__btn" data-event-date="${e.date}" data-region="${e.pref}" data-venue="${e.city} ${e.venue}" href="${prefillUrl(e)}" target="_blank" rel="noopener">${e.waitlist ? "キャンセル待ちで予約" : "無料で予約"}</a>`}
           </li>`;
         }).join("")}
       </ul>`;
